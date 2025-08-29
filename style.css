@@ -1,0 +1,108 @@
+.container{
+    /*border: 2px solid;*/
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.child{
+    width: 350px;
+    height: 350px;
+    border: 2px solid;
+    flex-shrink: 0;
+}
+img{
+    width: 100%;
+    height: 100%;
+}
+
+h3{
+    opacity: 0;
+}
+.child-1:hover >img{
+        display: none;
+}
+.child-1:hover >h3{
+    opacity: 1;
+    text-align: center;
+    font-size: 30px;
+}
+.child-1:hover{
+    background-color: lightblue;
+}
+.child-2:hover >img{
+        display: none;
+}
+.child-2:hover >h3{
+    opacity: 1;
+    text-align: center;
+    font-size: 30px;
+}
+.child-2:hover{
+    background-color: lightcoral;
+}
+.child-3:hover >img{
+        display: none;
+}
+.child-3:hover >h3{
+    opacity: 1;
+    text-align: center;
+    font-size: 30px;
+}
+.child-3:hover{
+    background-color: lightgray;
+}
+.child-4:hover >img{
+        display: none;
+}
+.child-4:hover >h3{
+    opacity: 1;
+    text-align: center;
+    font-size: 30px;
+}
+.child-4:hover{
+    background-color: lightgreen;
+}
+.child-5:hover >img{
+        display: none;
+}
+.child-5:hover >h3{
+    opacity: 1;
+    text-align: center;
+    font-size: 30px;
+}
+.child-5:hover{
+    background-color: lightpink;
+}
+.child-6:hover >img{
+        display: none;
+}
+.child-6:hover >h3{
+    opacity: 1;
+    text-align: center;
+    font-size: 30px;
+}
+.child-6:hover{
+    background-color: lightskyblue;
+}
+.child-7:hover >img{
+        display: none;
+}
+.child-7:hover >h3{
+    opacity: 1;
+    text-align: center;
+    font-size: 30px;
+}
+.child-7:hover{
+    background-color: lightyellow;
+}
+.child-8:hover >img{
+        display: none;
+}
+.child-8:hover >h3{
+    opacity: 1;
+    text-align: center;
+    font-size: 30px;
+}
+.child-8:hover{
+    background-color: limegreen;
+}
